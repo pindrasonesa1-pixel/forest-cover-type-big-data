@@ -1,18 +1,58 @@
-# Dashboard
+**Dashboard Documentation**
 
-Folder ini berisi dokumentasi visualisasi hasil analisis
-NYC Yellow Taxi Trip Data Tahun 2015.
 
-Dashboard dibuat menggunakan Google Looker Studio.
 
-Rencana visualisasi:
-1. Total perjalanan taksi
-2. Tren perjalanan berdasarkan waktu
-3. Distribusi jarak perjalanan
-4. Distribusi tarif perjalanan
-5. Analisis jumlah penumpang
-6. Pola permintaan berdasarkan hari
-7. Analisis wilayah perjalanan
-8. Ringkasan insight utama
+**Project**
 
-Link dashboard akan ditambahkan setelah dashboard selesai dibuat.
+Forest Cover Type Big Data Analysis
+
+
+
+**Dashboard Platform**
+
+Google Looker Studio
+
+
+
+**Dashboard Link**
+
+[https://datastudio.google.com/s/oWmFwSMqKgE ](https://datastudio.google.com/s/oWmFwSMqKgE)
+
+
+
+**Dashboard Overview**
+
+Dashboard menyajikan hasil analisis distribusi jenis tutupan hutan berdasarkan karakteristik geografis, topografi, jarak terhadap sumber hidrologi, dan kelompok lingkungan.
+
+
+
+**Visualizations**
+
+1\. Distribusi Jenis Tutupan Hutan
+
+2\. Distribusi Observasi Berdasarkan Kelompok Elevasi
+
+3\. Distribusi Observasi Berdasarkan Kelompok Kemiringan
+
+4\. Rata-Rata Elevasi Berdasarkan Jenis Tutupan Hutan
+
+5\. Rata-Rata Kemiringan Berdasarkan Jenis Tutupan Hutan
+
+6\. Rata-Rata Jarak ke Sumber Hidrologi Berdasarkan Jenis Tutupan Hutan
+
+
+
+**Interactive Filters**
+
+\- Jenis Tutupan Hutan
+
+\- Kelompok Elevasi
+
+\- Kelompok Kemiringan
+
+
+
+**Platform**
+
+Google Looker Studio dengan sumber data Google BigQuery.
+
