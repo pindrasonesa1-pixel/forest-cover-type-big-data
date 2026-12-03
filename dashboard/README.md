@@ -16,8 +16,7 @@ Google Looker Studio
 
 **Dashboard Link**
 
-[https://datastudio.google.com/s/oWmFwSMqKgE ](https://datastudio.google.com/s/oWmFwSMqKgE)
-
+[(https://datastudio.google.com/s/mk8NSHH9Fz8)]([url](https://datastudio.google.com/s/mk8NSHH9Fz8))
 
 
 **Dashboard Overview**
